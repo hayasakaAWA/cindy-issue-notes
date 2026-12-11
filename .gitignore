@@ -1,0 +1,8 @@
+# 原始截图含个人对话内容，只保留脱敏后的测量图
+assets/_*.png
+assets/14009-window*.png
+
+# 发帖草稿先留在本地，确认后需要再入库
+drafts/
+
+__pycache__/
